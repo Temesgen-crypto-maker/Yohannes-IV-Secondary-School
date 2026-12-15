@@ -7,11 +7,12 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+ <a class="skip-link" href="#main-content">Skip to main content</a>
  <header class="site-header">
    <div class="container header-inner">
      <a class="brand" href="index.html"><span class="brand-mark"><img src="images/school logo.png" alt="Yohannes IV Secondary School Logo"></span><span>Yohannes IV<small>SECONDARY SCHOOL</small></span></a>
      <nav aria-label="Main navigation">
-       <a class="active" href="index.html">Home</a>
+       <a class="active" href="index.html" aria-current="page">Home</a>
        <a class="" href="about.html">About</a>
        <a class="" href="academics.html">Academics</a>
        <a class="" href="student-life.html">Student Life</a>
@@ -19,7 +20,7 @@
      </nav>
    </div>
  </header>
- <main>
+ <main id="main-content" tabindex="-1">
   <section class="hero">
     <div class="hero-content">
       <div class="hero-text">
@@ -111,11 +112,11 @@
         <div class="gallery-caption">
           <h3>Learning Together</h3>
           <p>Building knowledge through education.</p>
-        </div>
+        </div>                    
   
       </div>
   
-      <!-- Sports -->
+      <!-- Sports -->                                                                                                                                                                                           
       <div class="gallery-card">
   
         <img src="images/sport.png" alt="Students participating in sports">

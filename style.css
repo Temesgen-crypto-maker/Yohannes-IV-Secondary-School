@@ -2,10 +2,10 @@
 :root {
   --navy: #102a43;
   --blue: #176b87;
-  --teal: #2a9d8f;
+  --teal: #217568;
   --gold: #e9b44c;
   --ink: #243b53;
-  --muted: #627d98;
+  --muted: #526b80;
   --pale: #f2f7f8;
 } 
 * {
@@ -44,6 +44,35 @@ p {
 a {
   text-decoration: none;
   color: inherit;
+}
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -48px;
+  z-index: 1000;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: white;
+  color: var(--navy);
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(16, 42, 67, 0.18);
+  transition: top 0.2s ease;
+}
+.skip-link:focus {
+  top: 12px;
+}
+:where(a, button, input, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #145ec1;
+  outline-offset: 3px;
+}
+a:focus-visible,
+button:focus-visible {
+  border-radius: 4px;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #526b80;
+  opacity: 1;
 }
 .container {
   width: min(1100px, calc(100% - 40px));
@@ -150,7 +179,7 @@ nav a.active {
   text-align: center;
 }
 .education-heading span {
-  color: #d6a52a;
+  color: #806000;
   font-weight: bold;
   letter-spacing: 2px;
   font-size: 13px;
@@ -334,7 +363,7 @@ nav a.active {
 }
 
 .gallery-heading span {
-  color: #d6a52a;
+  color: #806000;
   font-size: 13px;
   font-weight: bold;
   letter-spacing: 2px;
@@ -347,7 +376,7 @@ nav a.active {
 }
 
 .gallery-heading p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.8;
 }
 
@@ -391,7 +420,7 @@ nav a.active {
 }
 
 .gallery-caption p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.6;
 }
 
@@ -419,7 +448,7 @@ nav a.active {
   cursor: pointer;
 }
 .button:hover {
-  background: #21877c;
+  background: #17675c;
 }
 .page-hero {
   background: linear-gradient(110deg, #102a43, #176b87);
@@ -501,7 +530,7 @@ nav a.active {
 }
 
 .academic-intro-content span {
-  color: #d6a52a;
+  color: #806000;
   font-weight: bold;
   letter-spacing: 2px;
 }
@@ -513,7 +542,7 @@ nav a.active {
 }
 
 .academic-intro-content p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.9;
   margin-bottom: 15px;
 }
@@ -563,7 +592,7 @@ nav a.active {
 
 .grade-card p,
 .subject-card p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.7;
 }
 
@@ -640,7 +669,7 @@ textarea {
 }
 
 .gallery-heading span {
-  color: #d6a52a;
+  color: #806000;
   font-weight: bold;
   letter-spacing: 2px;
 }
@@ -652,7 +681,7 @@ textarea {
 }
 
 .gallery-heading p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.8;
 }
 
@@ -696,7 +725,7 @@ textarea {
 
 .student-intro-content span,
 .activities-heading span {
-  color: #d6a52a;
+  color: #806000;
   font-weight: bold;
   letter-spacing: 2px;
 }
@@ -708,7 +737,7 @@ textarea {
 }
 
 .student-intro-content p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.9;
   margin-bottom: 15px;
 }
@@ -732,7 +761,7 @@ textarea {
 }
 
 .activities-heading p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.8;
 }
 
@@ -763,7 +792,7 @@ textarea {
 }
 
 .activity-card p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.8;
 }
 
@@ -788,7 +817,7 @@ textarea {
 }
 
 .student-gallery-heading span {
-  color: #d6a52a;
+  color: #806000;
   font-weight: bold;
   letter-spacing: 2px;
 }
@@ -800,7 +829,7 @@ textarea {
 }
 
 .student-gallery-heading p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.8;
 }
 
@@ -863,7 +892,7 @@ textarea {
 }
 
 .history-gallery-heading span {
-  color: #d6a52a;
+  color: #806000;
   font-weight: bold;
   letter-spacing: 2px;
 }
@@ -875,7 +904,7 @@ textarea {
 }
 
 .history-gallery-heading p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.8;
 }
 
@@ -917,7 +946,7 @@ textarea {
 }
 
 .history-caption p {
-  color: #64748b;
+  color: #526b80;
   line-height: 1.7;
 }
 
@@ -1229,9 +1258,10 @@ textarea {
 
 .contact-section input:focus,
 .contact-section textarea:focus {
-  outline: none;
+  outline: 3px solid #145ec1;
+  outline-offset: 2px;
   border-color: #299d91;
-  box-shadow: 0 0 5px rgba(41, 157, 145, 0.25);
+  box-shadow: none;
 }
 
 .contact-section textarea {
@@ -1244,5 +1274,20 @@ textarea {
   .contact-section {
     grid-template-columns: 1fr;
     padding: 40px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
